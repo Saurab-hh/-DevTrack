@@ -1,0 +1,8 @@
+# Copy this file to db.properties (in the same directory or working directory config/)
+# and fill in your local MySQL 8 credentials.
+# You can also override these via environment variables:
+#   DEVTRACK_DB_URL, DEVTRACK_DB_USER, DEVTRACK_DB_PASSWORD
+
+db.url=jdbc:mysql://localhost:3306/devtrack?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=devtrack_user
+db.password=CHANGE_ME

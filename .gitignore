@@ -1,0 +1,25 @@
+# Compiled class files and Maven build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Local database credentials (never commit secrets)
+src/main/resources/config/db.properties
+config/db.properties
+.env
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs and OS files
+*.log
+logs/
+.DS_Store
+Thumbs.db
